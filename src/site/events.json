@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-11T03:31:03.964Z",
-  "updated": "2026-12-11T03:31:03.964Z",
+  "checked": "2026-12-12T03:23:59.684Z",
+  "updated": "2026-12-12T03:23:59.684Z",
   "sources": [
     "Visit Seattle",
     "City of Seattle",
@@ -13,204 +13,6 @@
     "radiusMiles": 3
   },
   "events": [
-    {
-      "id": "tm-vvG1HZ_2Sp6WPc",
-      "title": "Pre-Game Tours - Climate Pledge Arena Tours",
-      "start": "2026-12-10T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Climate Pledge Arena",
-        "address": "334 1st Ave N",
-        "lat": 47.622126,
-        "lng": -122.354016
-      },
-      "category": "Community",
-      "url": "https://www.ticketmaster.com/pregame-tours-climate-pledge-arena-tours-seattle-washington-12-10-2026/event/0F0064FCD61FD96D",
-      "image": "https://s1.ticketm.net/dam/e/f12/f9c22c6a-866c-46a9-80f2-a37eaab76f12_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "sg-179237705",
-      "title": "Open Adoption Hours",
-      "start": "2026-12-10T21:00:00Z",
-      "end": "2026-12-11T01:00:00.000Z",
-      "allDay": false,
-      "venue": {
-        "name": "2061 15th Ave. W.",
-        "address": "2061 15th Ave W, Seattle, WA 98119",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D179237705",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-gov"
-    },
-    {
-      "id": "sg-213350327",
-      "title": "Holiday Night Market",
-      "start": "2026-12-11T01:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Pike Place Market",
-        "address": "85 Pike St, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Market",
-      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D213350327",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-gov"
-    },
-    {
-      "id": "sg-194911620",
-      "title": "Sound Medicine for Liberation and Healing",
-      "start": "2026-12-11T02:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "ARTS at King Street Station",
-        "address": null,
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D194911620",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-gov"
-    },
-    {
-      "id": "tm-Z7r9jZ1A708Qd",
-      "title": "Dina Martina",
-      "start": "2026-12-11T04:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Union Arts Center",
-        "address": "700 Union Street",
-        "lat": 47.6115,
-        "lng": -122.334297
-      },
-      "category": "Arts & theatre",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A708Qd",
-      "image": "https://s1.ticketm.net/dam/a/f39/eed416a5-01e6-497b-b9ed-7d3ca54e6f39_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-Z7r9jZ1AAeAZF",
-      "title": "Spike and the Gimme Gimmes w/ Riverboat Gamblers",
-      "start": "2026-12-11T04:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "The Showbox",
-        "address": "1426 1st Ave.",
-        "lat": 47.602402,
-        "lng": -122.325996
-      },
-      "category": null,
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeAZF",
-      "image": "https://s1.ticketm.net/dam/c/f51/ee785ed6-f806-4195-98f4-69f67e09df51_106201_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "e12-110584",
-      "title": "Cabaret Nutcracker",
-      "start": "2026-12-11T08:00:00Z",
-      "end": "2026-12-27T08:00:00Z",
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "The Triple Door, 216 Union St, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://tickets.thetripledoor.net/eventperformances.asp?evt=606",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-104510",
-      "title": "Christmas improv",
-      "start": "2026-12-11T08:00:00Z",
-      "end": "2026-12-23T08:00:00Z",
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "Unexpected Productions Improv, 1428 Post Alley, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://www.eventbrite.com/e/an-improvised-christmas-carol-tickets-1984491097293",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-100357",
-      "title": "Christmas play",
-      "start": "2026-12-11T08:00:00Z",
-      "end": "2026-12-27T08:00:00Z",
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "ACT Theatre, 700 Union St, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Arts & theatre",
-      "url": "https://www.unionartscenter.org/a-christmas-carol-2026/",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-120457",
-      "title": "Family Christmas experience",
-      "start": "2026-12-11T08:00:00Z",
-      "end": "2026-12-24T08:00:00Z",
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "Westlake Center, 400 Pine St, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Family",
-      "url": "https://litimmersive.com/",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-118731",
-      "title": "Holiday party in the park",
-      "start": "2026-12-11T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "Seneca Plaza, 600 Seneca St, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://www.freewayparkassociation.org/news/bookcarts-amp-buskers-kjsl6-4mly3-sj6x3-9jgcx-yktrk",
-      "image": null,
-      "priceFrom": 0,
-      "source": "events12"
-    },
     {
       "id": "tm-vvG1HZ_4RrCXFE",
       "title": "Lumen Field Stadium Tours",
@@ -228,42 +30,6 @@
       "image": "https://s1.ticketm.net/dam/a/6ba/cca88b1c-9704-49ea-83ff-23d0e4c246ba_1665171_RETINA_LANDSCAPE_16_9.jpg",
       "priceFrom": null,
       "source": "ticketmaster"
-    },
-    {
-      "id": "e12-100250",
-      "title": "Nutcracker ballet",
-      "start": "2026-12-11T08:00:00Z",
-      "end": "2026-12-27T08:00:00Z",
-      "allDay": true,
-      "venue": {
-        "name": "Seattle Center",
-        "address": "McCaw Hall, 321 Mercer St, Seattle, WA 98109",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Arts & theatre",
-      "url": "https://www.pnb.org/nutcracker/",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "sc-46490",
-      "title": "Seattle Center Sculpture Walk 2026",
-      "start": "2026-12-11T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Seattle Center",
-        "address": null,
-        "lat": 47.6219473,
-        "lng": -122.3517443
-      },
-      "category": "Museums & galleries",
-      "url": "https://www.seattlecenter.com/events/event-calendar/seattle-center-sculpture-walk-2026-x46490",
-      "image": null,
-      "priceFrom": 0,
-      "source": "seattle-center"
     },
     {
       "id": "tm-vvG1HZ_7HoIcf_",
@@ -284,81 +50,9 @@
       "source": "ticketmaster"
     },
     {
-      "id": "e12-120368",
-      "title": "The Wizard of Oz",
-      "start": "2026-12-11T08:00:00Z",
-      "end": "2026-12-27T08:00:00Z",
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "The 5th Avenue Theatre, 1308 5th Ave, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://www.5thavenue.org/shows/2026-27/the-wizard-of-oz/",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "sc-47953",
-      "title": "Winterfest Train and Village",
-      "start": "2026-12-11T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Armory",
-        "address": null,
-        "lat": 47.6215514,
-        "lng": -122.3509426
-      },
-      "category": "Festivals",
-      "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47953",
-      "image": null,
-      "priceFrom": 0,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sg-207247739",
-      "title": "Daybreak Community & Land Tending",
-      "start": "2026-12-11T19:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Seattle",
-        "address": null,
-        "lat": null,
-        "lng": null
-      },
-      "category": "Volunteering",
-      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D207247739",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-gov"
-    },
-    {
-      "id": "sg-214104639",
-      "title": "Discovery park beach habitat restoration weeding and planting",
-      "start": "2026-12-11T20:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "3801 W Government Way",
-        "address": null,
-        "lat": null,
-        "lng": null
-      },
-      "category": "Volunteering",
-      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D214104639",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-gov"
-    },
-    {
       "id": "sg-182114594",
       "title": "Open Adoption Hours",
-      "start": "2026-12-11T21:00:00.000Z",
+      "start": "2026-12-11T21:00:00Z",
       "end": "2026-12-12T01:00:00.000Z",
       "allDay": false,
       "venue": {
@@ -372,42 +66,6 @@
       "image": null,
       "priceFrom": null,
       "source": "seattle-gov"
-    },
-    {
-      "id": "sc-george-balanchine-s-the-nutcracker-2026-",
-      "title": "George Balanchine’s The Nutcracker 2026: Sensory Friendly",
-      "start": "2026-12-11T22:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Marion Oliver McCaw Hall",
-        "address": null,
-        "lat": 47.6239994,
-        "lng": -122.3502714
-      },
-      "category": "Museums & galleries",
-      "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-sensory-friendly",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sc-43773",
-      "title": "German Christmas market",
-      "start": "2026-12-12T00:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Fisher Pavilion",
-        "address": null,
-        "lat": 47.6211235,
-        "lng": -122.352168
-      },
-      "category": "Market",
-      "url": "https://www.seattlecenter.com/events/event-calendar/2026-seattle-christmas-market-x43773",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-center"
     },
     {
       "id": "sg-202724511",
@@ -446,116 +104,26 @@
       "source": "seattle-gov"
     },
     {
-      "id": "tm-Z7r9jZ1AA7ojk",
-      "title": "Earlybirds Club (21 and Over)",
-      "start": "2026-12-12T02:00:00Z",
+      "id": "tm-Z7r9jZ1AA7AuE",
+      "title": "George Balanchine's The Nutcracker",
+      "start": "2026-12-12T03:30:00Z",
       "end": null,
       "allDay": false,
       "venue": {
-        "name": "The Showbox",
-        "address": "1426 1st Ave.",
-        "lat": 47.602402,
-        "lng": -122.325996
-      },
-      "category": "Music",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ojk",
-      "image": "https://s1.ticketm.net/dam/a/2bb/8bc3e5bc-c95a-4f9c-a2dc-b95d347992bb_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "sc-symetra-holiday-film-series-at-winterfes",
-      "title": "Symetra Holiday Film Series at Winterfest: Dr. Seuss' How The Grinch Stole Christmas",
-      "start": "2026-12-12T02:30:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Armory",
-        "address": null,
-        "lat": 47.6215514,
-        "lng": -122.3509426
-      },
-      "category": "Festivals",
-      "url": "https://www.seattlecenter.com/events/event-calendar/symetra-holiday-film-series-at-winterfest-dr-seuss-how-the-grinch-stole-christmas",
-      "image": null,
-      "priceFrom": 0,
-      "source": "seattle-center"
-    },
-    {
-      "id": "tm-Z7r9jZ1AAZKA4",
-      "title": "Eyes Set To Kill",
-      "start": "2026-12-12T03:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "El Corazon",
-        "address": "109 Eastlake Avenue East",
+        "name": "McCaw Hall",
+        "address": "321 Mercer St",
         "lat": 47.630699,
         "lng": -122.3461
       },
-      "category": "Music",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZKA4",
-      "image": "https://s1.ticketm.net/dam/a/0f7/bd7d3583-051b-418a-9607-786cc558a0f7_RETINA_LANDSCAPE_16_9.jpg",
+      "category": "Arts & theatre",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7AuE",
+      "image": "https://s1.ticketm.net/dam/a/3da/37082eeb-0f73-4c40-a344-e344ac2063da_1569201_RETINA_LANDSCAPE_16_9.jpg",
       "priceFrom": null,
       "source": "ticketmaster"
     },
     {
-      "id": "sc-51900",
-      "title": "A Klingon Christmas Carol",
-      "start": "2026-12-12T03:30:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Center Theatre at Seattle Center",
-        "address": null,
-        "lat": 47.6215106,
-        "lng": -122.3508846
-      },
-      "category": null,
-      "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51900",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sc-50411",
-      "title": "Peter Pan Goes Wrong",
-      "start": "2026-12-12T03:30:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Seattle Repertory Theatre",
-        "address": null,
-        "lat": 47.6239152,
-        "lng": -122.3536861
-      },
-      "category": null,
-      "url": "https://www.seattlecenter.com/events/event-calendar/peter-pan-goes-wrong-x50411",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sc-the-best-christmas-pageant-ever",
-      "title": "The Best Christmas Pageant Ever",
-      "start": "2026-12-12T03:30:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Seattle Repertory Theatre",
-        "address": null,
-        "lat": 47.6239152,
-        "lng": -122.3536861
-      },
-      "category": null,
-      "url": "https://www.seattlecenter.com/events/event-calendar/the-best-christmas-pageant-ever",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-center"
-    },
-    {
       "id": "tm-vvG1HZ_GNVgZXP",
-      "title": "Hip Nutcracker",
+      "title": "The Hip Hop Nutcracker with Special Guest MC Kurtis Blow",
       "start": "2026-12-12T04:00:00Z",
       "end": null,
       "allDay": false,
@@ -680,6 +248,60 @@
       "source": "events12"
     },
     {
+      "id": "e12-104510",
+      "title": "Christmas improv",
+      "start": "2026-12-12T08:00:00Z",
+      "end": "2026-12-23T08:00:00Z",
+      "allDay": true,
+      "venue": {
+        "name": "Downtown",
+        "address": "Unexpected Productions Improv, 1428 Post Alley, Seattle, WA 98101",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://www.eventbrite.com/e/an-improvised-christmas-carol-tickets-1984491097293",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
+      "id": "e12-100357",
+      "title": "Christmas play",
+      "start": "2026-12-12T08:00:00Z",
+      "end": "2026-12-27T08:00:00Z",
+      "allDay": true,
+      "venue": {
+        "name": "Downtown",
+        "address": "ACT Theatre, 700 Union St, Seattle, WA 98101",
+        "lat": null,
+        "lng": null
+      },
+      "category": "Arts & theatre",
+      "url": "https://www.unionartscenter.org/a-christmas-carol-2026/",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
+      "id": "e12-120457",
+      "title": "Family Christmas experience",
+      "start": "2026-12-12T08:00:00Z",
+      "end": "2026-12-24T08:00:00Z",
+      "allDay": true,
+      "venue": {
+        "name": "Downtown",
+        "address": "Westlake Center, 400 Pine St, Seattle, WA 98101",
+        "lat": null,
+        "lng": null
+      },
+      "category": "Family",
+      "url": "https://litimmersive.com/",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
       "id": "e12-120464",
       "title": "Fantasy party",
       "start": "2026-12-12T08:00:00Z",
@@ -698,19 +320,19 @@
       "source": "events12"
     },
     {
-      "id": "e12-119075",
-      "title": "Gourmet cooking class",
+      "id": "e12-118516",
+      "title": "Hockey",
       "start": "2026-12-12T08:00:00Z",
-      "end": "2026-12-31T08:00:00Z",
+      "end": null,
       "allDay": true,
       "venue": {
-        "name": "Belltown",
-        "address": "Hotel Andra, 2000 4th Ave, Seattle, WA 98121",
+        "name": "Seattle Center",
+        "address": "Climate Pledge Arena, 334 1st Ave N, Seattle, WA 98109",
         "lat": null,
         "lng": null
       },
       "category": null,
-      "url": "https://www.hotstovesociety.com/store/events/",
+      "url": "https://www.nhl.com/kraken/schedule/2026-12-01",
       "image": null,
       "priceFrom": null,
       "source": "events12"
@@ -732,6 +354,24 @@
       "image": "https://s1.ticketm.net/dam/a/6ba/cca88b1c-9704-49ea-83ff-23d0e4c246ba_1665171_RETINA_LANDSCAPE_16_9.jpg",
       "priceFrom": null,
       "source": "ticketmaster"
+    },
+    {
+      "id": "e12-100250",
+      "title": "Nutcracker ballet",
+      "start": "2026-12-12T08:00:00Z",
+      "end": "2026-12-27T08:00:00Z",
+      "allDay": true,
+      "venue": {
+        "name": "Seattle Center",
+        "address": "McCaw Hall, 321 Mercer St, Seattle, WA 98109",
+        "lat": null,
+        "lng": null
+      },
+      "category": "Arts & theatre",
+      "url": "https://www.pnb.org/nutcracker/",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
     },
     {
       "id": "tm-vvG1HZ_2SpauPz",
@@ -950,6 +590,24 @@
       "source": "seattle-center"
     },
     {
+      "id": "sg-179239927",
+      "title": "Open Adoption Hours",
+      "start": "2026-12-12T21:00:00.000Z",
+      "end": "2026-12-13T01:00:00.000Z",
+      "allDay": false,
+      "venue": {
+        "name": "2061 15th Ave. W.",
+        "address": "2061 15th Ave W, Seattle, WA 98119",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D179239927",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-gov"
+    },
+    {
       "id": "tm-vvG1HZ_4lKuQmx",
       "title": "Women's Basketball vs Lewis & Clark",
       "start": "2026-12-12T21:00:00Z",
@@ -986,6 +644,114 @@
       "source": "seattle-gov"
     },
     {
+      "id": "sc-47383",
+      "title": "George Balanchine’s The Nutcracker 2026",
+      "start": "2026-12-12T22:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Marion Oliver McCaw Hall",
+        "address": null,
+        "lat": 47.6239994,
+        "lng": -122.3502714
+      },
+      "category": "Museums & galleries",
+      "url": "https://www.seattlecenter.com/events/event-calendar/george-balanchines-the-nutcracker-2026-x47383",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
+    },
+    {
+      "id": "sc-50412",
+      "title": "Peter Pan Goes Wrong",
+      "start": "2026-12-12T22:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Seattle Repertory Theatre",
+        "address": null,
+        "lat": 47.6239152,
+        "lng": -122.3536861
+      },
+      "category": null,
+      "url": "https://www.seattlecenter.com/events/event-calendar/peter-pan-goes-wrong-x50412",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
+    },
+    {
+      "id": "sc-50674",
+      "title": "The Best Christmas Pageant Ever",
+      "start": "2026-12-12T22:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Seattle Repertory Theatre",
+        "address": null,
+        "lat": 47.6239152,
+        "lng": -122.3536861
+      },
+      "category": null,
+      "url": "https://www.seattlecenter.com/events/event-calendar/the-best-christmas-pageant-ever-x50674",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
+    },
+    {
+      "id": "sc-winterfest-entertainment-seattle-center-",
+      "title": "Winterfest Entertainment: Seattle Center Classical presents Swedish Singers of Seattle",
+      "start": "2026-12-12T22:30:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Armory",
+        "address": null,
+        "lat": 47.6215514,
+        "lng": -122.3509426
+      },
+      "category": "Festivals",
+      "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-seattle-center-classical-presents-swedish-singers-of-seattle",
+      "image": null,
+      "priceFrom": 0,
+      "source": "seattle-center"
+    },
+    {
+      "id": "tm-Z7r9jZ1A708Qa",
+      "title": "Dina Martina",
+      "start": "2026-12-12T23:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Union Arts Center",
+        "address": "700 Union Street",
+        "lat": 47.6115,
+        "lng": -122.334297
+      },
+      "category": "Arts & theatre",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1A708Qa",
+      "image": "https://s1.ticketm.net/dam/a/f39/eed416a5-01e6-497b-b9ed-7d3ca54e6f39_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-vvG1HZ_GNVU8Xl",
+      "title": "Hip Nutcracker",
+      "start": "2026-12-12T23:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Moore Theatre",
+        "address": "1932 2nd Ave",
+        "lat": 47.61196,
+        "lng": -122.34142
+      },
+      "category": "Arts & theatre",
+      "url": "https://www.ticketmaster.com/the-hip-hop-nutcracker-with-special-seattle-washington-12-12-2026/event/0F0064C8F4D90FAB",
+      "image": "https://s1.ticketm.net/dam/a/3f0/598d846c-1a2a-4193-b767-e0ed6138e3f0_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
       "id": "sg-211883490",
       "title": "Waterfront Park Firepit Socials (Bonfires)",
       "start": "2026-12-12T23:00:00.000Z",
@@ -1002,6 +768,132 @@
       "image": null,
       "priceFrom": null,
       "source": "seattle-gov"
+    },
+    {
+      "id": "sc-51880",
+      "title": "Kraken Pregame in the Armory 26/27",
+      "start": "2026-12-13T01:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Armory",
+        "address": null,
+        "lat": 47.6215514,
+        "lng": -122.3509426
+      },
+      "category": "Sports",
+      "url": "https://www.seattlecenter.com/events/event-calendar/kraken-pregame-in-the-armory-26/27-x51880",
+      "image": null,
+      "priceFrom": 0,
+      "source": "seattle-center"
+    },
+    {
+      "id": "tm-vvG1HZ_4h4oRnn",
+      "title": "Men's Basketball vs The University of Puget Sound",
+      "start": "2026-12-13T01:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Seattle University Redhawk Center",
+        "address": "550 14th Ave",
+        "lat": 47.606668,
+        "lng": -122.314139
+      },
+      "category": "Sports",
+      "url": "https://www.ticketmaster.com/mens-basketball-vs-the-university-of-seattle-washington-12-12-2026/event/0F006556D546FAAA",
+      "image": "https://s1.ticketm.net/dam/e/8b4/03466c39-c0ca-46b8-b401-cc21c49118b4_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "sc-winterfest-entertainment-seattle-center-",
+      "title": "Winterfest Entertainment: Seattle Center Classical Holiday Sing-Along",
+      "start": "2026-12-13T02:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "International Fountain",
+        "address": null,
+        "lat": 47.6219473,
+        "lng": -122.3517443
+      },
+      "category": "Festivals",
+      "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-entertainment-seattle-center-classical-holiday-sing-along",
+      "image": null,
+      "priceFrom": 0,
+      "source": "seattle-center"
+    },
+    {
+      "id": "sc-50675",
+      "title": "Seattle Kraken vs Nashville Predators",
+      "start": "2026-12-13T03:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Climate Pledge Arena",
+        "address": null,
+        "lat": 47.6221,
+        "lng": -122.353988
+      },
+      "category": "Sports",
+      "url": "https://www.seattlecenter.com/events/event-calendar/seattle-kraken-vs-nashville-predators-x50675",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
+    },
+    {
+      "id": "sc-51901",
+      "title": "A Klingon Christmas Carol",
+      "start": "2026-12-13T03:30:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Center Theatre at Seattle Center",
+        "address": null,
+        "lat": 47.6215106,
+        "lng": -122.3508846
+      },
+      "category": null,
+      "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-x51901",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
+    },
+    {
+      "id": "tm-Z7r9jZ1AAZePk",
+      "title": "The Wizard of Oz",
+      "start": "2026-12-13T03:30:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "5th Avenue Theatre",
+        "address": "1308 5th Ave",
+        "lat": 47.6115,
+        "lng": -122.334297
+      },
+      "category": null,
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZePk",
+      "image": "https://s1.ticketm.net/dam/c/8cf/a6653880-7899-4f67-8067-1f95f4d158cf_124761_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "e12-110584",
+      "title": "Cabaret Nutcracker",
+      "start": "2026-12-13T08:00:00Z",
+      "end": "2026-12-27T08:00:00Z",
+      "allDay": true,
+      "venue": {
+        "name": "Downtown",
+        "address": "The Triple Door, 216 Union St, Seattle, WA 98101",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://tickets.thetripledoor.net/eventperformances.asp?evt=606",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
     },
     {
       "id": "e12-118515",
@@ -1022,6 +914,42 @@
       "source": "events12"
     },
     {
+      "id": "e12-119534",
+      "title": "Game-playing party",
+      "start": "2026-12-13T08:00:00Z",
+      "end": null,
+      "allDay": true,
+      "venue": {
+        "name": "Downtown",
+        "address": "GameWorks, 1511 7th Ave, Seattle, WA 98101",
+        "lat": null,
+        "lng": null
+      },
+      "category": "Sports",
+      "url": "https://www.eventbrite.com/e/seattle-indies-holiday-party-2026-tickets-2003628232981",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
+      "id": "e12-104516",
+      "title": "Holiday chorus",
+      "start": "2026-12-13T08:00:00Z",
+      "end": "2026-12-22T08:00:00Z",
+      "allDay": true,
+      "venue": {
+        "name": "Downtown",
+        "address": "Benaroya Hall, 200 University St, Seattle, WA 98101",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://www.seattlemenschorus.org/2026/09/03/prance-and-be-merry/",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
       "id": "sg-212187737",
       "title": "Tidy Uptown Monthly Cleanup",
       "start": "2026-12-13T18:00:00.000Z",
@@ -1035,6 +963,78 @@
       },
       "category": "Volunteering",
       "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D212187737",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-gov"
+    },
+    {
+      "id": "sg-211883491",
+      "title": "Waterfront Park Firepit Socials (Bonfires)",
+      "start": "2026-12-13T23:00:00.000Z",
+      "end": "2026-12-14T02:00:00.000Z",
+      "allDay": false,
+      "venue": {
+        "name": "Waterfront Park",
+        "address": "1951 Alaskan Wy, Seattle, WA 98101",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D211883491",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-gov"
+    },
+    {
+      "id": "sg-178649596",
+      "title": "Community Involvement Commission Meeting",
+      "start": "2026-12-15T01:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Seattle City Hall",
+        "address": null,
+        "lat": null,
+        "lng": null
+      },
+      "category": "Public meetings",
+      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D178649596",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-gov"
+    },
+    {
+      "id": "sg-204684400",
+      "title": "Connect and Assist: Utility Bill Assistance",
+      "start": "2026-12-15T18:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Seattle Municipal Tower",
+        "address": "700 5th Ave, Seattle, WA 98104",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D204684400",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-gov"
+    },
+    {
+      "id": "sg-194808580",
+      "title": "City Council",
+      "start": "2026-12-15T22:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Council Chambers",
+        "address": "600 4th Ave, Seattle, WA 98104",
+        "lat": null,
+        "lng": null
+      },
+      "category": "Public meetings",
+      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D194808580",
       "image": null,
       "priceFrom": null,
       "source": "seattle-gov"
