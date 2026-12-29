@@ -1,8 +1,7 @@
 {
-  "checked": "2026-12-28T20:50:34.845Z",
-  "updated": "2026-12-28T20:50:34.845Z",
+  "checked": "2026-12-29T18:04:13.845Z",
+  "updated": "2026-12-29T18:04:13.845Z",
   "sources": [
-    "Visit Seattle",
     "City of Seattle",
     "Seattle Center",
     "Events12",
@@ -16,7 +15,7 @@
     {
       "id": "e12-107166",
       "title": "Gingerbread Village",
-      "start": "2026-12-28T08:00:00Z",
+      "start": "2026-12-29T08:00:00Z",
       "end": null,
       "allDay": true,
       "venue": {
@@ -30,114 +29,6 @@
       "image": null,
       "priceFrom": 0,
       "source": "events12"
-    },
-    {
-      "id": "vs-442263158",
-      "title": "Peter Pan Goes Wrong",
-      "start": "2026-12-28T08:00:00Z",
-      "end": "2027-01-03T08:00:00Z",
-      "allDay": true,
-      "venue": {
-        "name": "Seattle Rep",
-        "address": null,
-        "lat": null,
-        "lng": null
-      },
-      "category": "Arts & theatre",
-      "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
-      "image": null,
-      "priceFrom": null,
-      "source": "visit-seattle"
-    },
-    {
-      "id": "sc-46507",
-      "title": "Seattle Center Sculpture Walk 2026",
-      "start": "2026-12-28T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Seattle Center",
-        "address": null,
-        "lat": 47.6219473,
-        "lng": -122.3517443
-      },
-      "category": "Museums & galleries",
-      "url": "https://www.seattlecenter.com/events/event-calendar/seattle-center-sculpture-walk-2026-x46507",
-      "image": null,
-      "priceFrom": 0,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sc-47969",
-      "title": "Winterfest Train and Village",
-      "start": "2026-12-28T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Armory",
-        "address": null,
-        "lat": 47.6215514,
-        "lng": -122.3509426
-      },
-      "category": "Festivals",
-      "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47969",
-      "image": null,
-      "priceFrom": 0,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sg-215789010",
-      "title": "Seattle Film Commission",
-      "start": "2026-12-28T18:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Seattle City Hall",
-        "address": "600 4th Ave, Seattle, WA 98104",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Film",
-      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D215789010",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-gov"
-    },
-    {
-      "id": "tm-vvG1HZ_oS_sNLj",
-      "title": "Beauty and The Beast",
-      "start": "2026-12-29T03:30:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Paramount Theatre",
-        "address": "911 Pine St",
-        "lat": 47.613566,
-        "lng": -122.33191
-      },
-      "category": "Arts & theatre",
-      "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-28-2026/event/0F00651CD9C637DC",
-      "image": "https://s1.ticketm.net/dam/a/d79/77d6e32c-631c-4539-bd38-1b848f90cd79_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-Z7r9jZ1AAA4PF",
-      "title": "Kenny G",
-      "start": "2026-12-29T03:30:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Jazz Alley",
-        "address": "2033 6th Ave.",
-        "lat": 47.6157,
-        "lng": -122.344498
-      },
-      "category": "Music",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4PF",
-      "image": "https://s1.ticketm.net/dam/a/388/120de5c3-5da8-4708-aa63-3319aa178388_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
     },
     {
       "id": "e12-118516",
@@ -267,7 +158,7 @@
     },
     {
       "id": "tm-vvG1HZ_oS_wSLn",
-      "title": "Disney's Beauty and the Beast (Touring)",
+      "title": "Beauty and The Beast",
       "start": "2026-12-29T21:00:00Z",
       "end": null,
       "allDay": false,
@@ -374,6 +265,42 @@
       "source": "events12"
     },
     {
+      "id": "sc-46509",
+      "title": "Seattle Center Sculpture Walk 2026",
+      "start": "2026-12-30T08:00:00Z",
+      "end": null,
+      "allDay": true,
+      "venue": {
+        "name": "Seattle Center",
+        "address": null,
+        "lat": 47.6219473,
+        "lng": -122.3517443
+      },
+      "category": "Museums & galleries",
+      "url": "https://www.seattlecenter.com/events/event-calendar/seattle-center-sculpture-walk-2026-x46509",
+      "image": null,
+      "priceFrom": 0,
+      "source": "seattle-center"
+    },
+    {
+      "id": "sc-47971",
+      "title": "Winterfest Train and Village",
+      "start": "2026-12-30T08:00:00Z",
+      "end": null,
+      "allDay": true,
+      "venue": {
+        "name": "Armory",
+        "address": null,
+        "lat": 47.6215514,
+        "lng": -122.3509426
+      },
+      "category": "Festivals",
+      "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47971",
+      "image": null,
+      "priceFrom": 0,
+      "source": "seattle-center"
+    },
+    {
       "id": "sc-51775",
       "title": "Chicka Chicka Boom Boom: The Holiday Show",
       "start": "2026-12-30T19:00:00Z",
@@ -426,6 +353,42 @@
       "image": "https://s1.ticketm.net/dam/a/d79/77d6e32c-631c-4539-bd38-1b848f90cd79_RETINA_LANDSCAPE_16_9.jpg",
       "priceFrom": null,
       "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z7r9jZ1AAe90o",
+      "title": "Kenny G",
+      "start": "2026-12-31T03:30:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Jazz Alley",
+        "address": "2033 6th Ave.",
+        "lat": 47.6157,
+        "lng": -122.344498
+      },
+      "category": "Music",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe90o",
+      "image": "https://s1.ticketm.net/dam/a/388/120de5c3-5da8-4708-aa63-3319aa178388_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "sc-50429",
+      "title": "Peter Pan Goes Wrong",
+      "start": "2026-12-31T03:30:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Seattle Repertory Theatre",
+        "address": null,
+        "lat": 47.6239152,
+        "lng": -122.3536861
+      },
+      "category": null,
+      "url": "https://www.seattlecenter.com/events/event-calendar/peter-pan-goes-wrong-x50429",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
     },
     {
       "id": "sc-winterfest-new-year-s-eve-celebration-ne",
@@ -644,42 +607,6 @@
       "source": "events12"
     },
     {
-      "id": "e12-119099",
-      "title": "Tango dance party",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Capitol Hill",
-        "address": "Dance Underground, 340 15th Ave E, Seattle, WA 98112",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Arts & theatre",
-      "url": "https://www.seattletango.com/event/event.htm#nye",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-119561",
-      "title": "Triple Door",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "The Triple Door, 216 Union St, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://tickets.thetripledoor.net/eventperformances.asp?evt=2296",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
       "id": "sg-204684405",
       "title": "Connect and Assist: Utility Bill Assistance",
       "start": "2026-12-31T18:00:00.000Z",
@@ -714,6 +641,24 @@
       "image": null,
       "priceFrom": null,
       "source": "seattle-gov"
+    },
+    {
+      "id": "tm-vvG1HZ_oS_MdOb",
+      "title": "Disney's Beauty and the Beast (Touring)",
+      "start": "2026-12-31T21:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Paramount Theatre",
+        "address": "911 Pine St",
+        "lat": 47.613566,
+        "lng": -122.33191
+      },
+      "category": "Arts & theatre",
+      "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-31-2026/event/0F00651CD9DC3818",
+      "image": "https://s1.ticketm.net/dam/a/d79/77d6e32c-631c-4539-bd38-1b848f90cd79_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
     },
     {
       "id": "sc-seattle-torrent-vs-new-york-sirens",
@@ -986,24 +931,6 @@
       "source": "ticketmaster"
     },
     {
-      "id": "tm-vvG1HZ_2SpGWJh",
-      "title": "Pre-Game Tours - Climate Pledge Arena Tours",
-      "start": "2027-01-02T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Climate Pledge Arena",
-        "address": "334 1st Ave N",
-        "lat": 47.622126,
-        "lng": -122.354016
-      },
-      "category": "Community",
-      "url": "https://www.ticketmaster.com/pregame-tours-climate-pledge-arena-tours-seattle-washington-01-02-2027/event/0F0064FCD633D99B",
-      "image": "https://s1.ticketm.net/dam/e/489/0b8860bf-b370-438d-b228-54b96376e489_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
-    },
-    {
       "id": "sg-206117004",
       "title": "We Love Tashkent and North Capitol Hill",
       "start": "2027-01-02T18:00:00.000Z",
@@ -1089,6 +1016,78 @@
       },
       "category": "Public meetings",
       "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D194233739",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-gov"
+    },
+    {
+      "id": "sg-214115046",
+      "title": "Land Use & Sustainability Committee",
+      "start": "2027-01-06T17:30:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Council Chambers",
+        "address": "600 4th Ave #2, Seattle, WA 98104",
+        "lat": null,
+        "lng": null
+      },
+      "category": "Public meetings",
+      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D214115046",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-gov"
+    },
+    {
+      "id": "sg-214115109",
+      "title": "Parks & City Light Committee",
+      "start": "2027-01-06T22:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Council Chambers",
+        "address": "600 4th Ave #2, Seattle, WA 98104",
+        "lat": null,
+        "lng": null
+      },
+      "category": "Public meetings",
+      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D214115109",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-gov"
+    },
+    {
+      "id": "sg-210833411",
+      "title": "Seattle Solid Waste Advisory Committee Meeting",
+      "start": "2027-01-07T01:30:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Seattle Municipal Tower",
+        "address": null,
+        "lat": null,
+        "lng": null
+      },
+      "category": "Public meetings",
+      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D210833411",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-gov"
+    },
+    {
+      "id": "sg-214115164",
+      "title": "Transportation, Waterfront, & Seattle Center Committee",
+      "start": "2027-01-07T17:30:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Council Chambers",
+        "address": "600 4th Ave #2, Seattle, WA 98104",
+        "lat": null,
+        "lng": null
+      },
+      "category": "Public meetings",
+      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D214115164",
       "image": null,
       "priceFrom": null,
       "source": "seattle-gov"
