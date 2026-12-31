@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-30T17:41:29.373Z",
-  "updated": "2026-12-30T17:41:29.373Z",
+  "checked": "2026-12-31T17:55:17.933Z",
+  "updated": "2026-12-31T17:55:17.933Z",
   "sources": [
     "Visit Seattle",
     "City of Seattle",
@@ -13,186 +13,6 @@
     "radiusMiles": 3
   },
   "events": [
-    {
-      "id": "e12-107166",
-      "title": "Gingerbread Village",
-      "start": "2026-12-30T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "Sheraton Grand Seattle, 1400 6th Ave, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://www.breakthrought1d.org/greaternorthwest/2026/10/09/sheraton-grand-seattle-gingerbread-village/",
-      "image": null,
-      "priceFrom": 0,
-      "source": "events12"
-    },
-    {
-      "id": "e12-120483",
-      "title": "Glowing art",
-      "start": "2026-12-30T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "Coliseum, 500 Pike St, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Museums & galleries",
-      "url": "https://conruartfoundation.org/coliseum-of-art/let-there-be-light",
-      "image": null,
-      "priceFrom": 0,
-      "source": "events12"
-    },
-    {
-      "id": "sc-46509",
-      "title": "Seattle Center Sculpture Walk 2026",
-      "start": "2026-12-30T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Seattle Center",
-        "address": null,
-        "lat": 47.6219473,
-        "lng": -122.3517443
-      },
-      "category": "Museums & galleries",
-      "url": "https://www.seattlecenter.com/events/event-calendar/seattle-center-sculpture-walk-2026-x46509",
-      "image": null,
-      "priceFrom": 0,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sc-47971",
-      "title": "Winterfest Train and Village",
-      "start": "2026-12-30T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Armory",
-        "address": null,
-        "lat": 47.6215514,
-        "lng": -122.3509426
-      },
-      "category": "Festivals",
-      "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47971",
-      "image": null,
-      "priceFrom": 0,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sc-51775",
-      "title": "Chicka Chicka Boom Boom: The Holiday Show",
-      "start": "2026-12-30T19:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Seattle Children&#39;s Theatre",
-        "address": null,
-        "lat": 47.6204545,
-        "lng": -122.3523744
-      },
-      "category": "Festivals",
-      "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51775",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sg-179644166",
-      "title": "Open Adoption Hours",
-      "start": "2026-12-30T21:00:00.000Z",
-      "end": "2026-12-31T01:00:00.000Z",
-      "allDay": false,
-      "venue": {
-        "name": "2061 15th Ave. W.",
-        "address": "2061 15th Ave W, Seattle, WA 98119",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D179644166",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-gov"
-    },
-    {
-      "id": "tm-vvG1HZ_oS_gSOu",
-      "title": "Disney's Beauty and the Beast (Touring)",
-      "start": "2026-12-31T03:30:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Paramount Theatre",
-        "address": "911 Pine St",
-        "lat": 47.613566,
-        "lng": -122.33191
-      },
-      "category": "Arts & theatre",
-      "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-30-2026/event/0F00651CD9D7380D",
-      "image": "https://s1.ticketm.net/dam/a/d79/77d6e32c-631c-4539-bd38-1b848f90cd79_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-Z7r9jZ1AAe90o",
-      "title": "Kenny G",
-      "start": "2026-12-31T03:30:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Jazz Alley",
-        "address": "2033 6th Ave.",
-        "lat": 47.6157,
-        "lng": -122.344498
-      },
-      "category": "Music",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe90o",
-      "image": "https://s1.ticketm.net/dam/a/388/120de5c3-5da8-4708-aa63-3319aa178388_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "sc-50429",
-      "title": "Peter Pan Goes Wrong",
-      "start": "2026-12-31T03:30:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Seattle Repertory Theatre",
-        "address": null,
-        "lat": 47.6239152,
-        "lng": -122.3536861
-      },
-      "category": null,
-      "url": "https://www.seattlecenter.com/events/event-calendar/peter-pan-goes-wrong-x50429",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sc-winterfest-new-year-s-eve-celebration-ne",
-      "title": "Winterfest New Year's Eve Celebration: New Years at the Needle",
-      "start": "2026-12-31T07:58:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "International Fountain",
-        "address": null,
-        "lat": 47.6219473,
-        "lng": -122.3517443
-      },
-      "category": "Festivals",
-      "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-new-years-eve-celebration-new-years-at-the-needle",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-center"
-    },
     {
       "id": "e12-120363",
       "title": "Aquarium happy hour",
@@ -248,21 +68,39 @@
       "source": "events12"
     },
     {
-      "id": "e12-117999",
-      "title": "Fireworks cruise",
+      "id": "e12-107166",
+      "title": "Gingerbread Village",
       "start": "2026-12-31T08:00:00Z",
       "end": null,
       "allDay": true,
       "venue": {
-        "name": "Waterfront",
-        "address": "Pier 55, 1101 Alaskan Way, Seattle, WA 98101",
+        "name": "Downtown",
+        "address": "Sheraton Grand Seattle, 1400 6th Ave, Seattle, WA 98101",
         "lat": null,
         "lng": null
       },
-      "category": "Tours",
-      "url": "https://www.argosycruises.com/cruises/new-years-eve-cruises/",
+      "category": null,
+      "url": "https://www.breakthrought1d.org/greaternorthwest/2026/10/09/sheraton-grand-seattle-gingerbread-village/",
       "image": null,
-      "priceFrom": null,
+      "priceFrom": 0,
+      "source": "events12"
+    },
+    {
+      "id": "e12-120483",
+      "title": "Glowing art",
+      "start": "2026-12-31T08:00:00Z",
+      "end": null,
+      "allDay": true,
+      "venue": {
+        "name": "Downtown",
+        "address": "Coliseum, 500 Pike St, Seattle, WA 98101",
+        "lat": null,
+        "lng": null
+      },
+      "category": "Museums & galleries",
+      "url": "https://conruartfoundation.org/coliseum-of-art/let-there-be-light",
+      "image": null,
+      "priceFrom": 0,
       "source": "events12"
     },
     {
@@ -446,6 +284,24 @@
       "source": "events12"
     },
     {
+      "id": "e12-119561",
+      "title": "Triple Door",
+      "start": "2026-12-31T08:00:00Z",
+      "end": null,
+      "allDay": true,
+      "venue": {
+        "name": "Downtown",
+        "address": "The Triple Door, 216 Union St, Seattle, WA 98101",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://tickets.thetripledoor.net/eventperformances.asp?evt=2296",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
       "id": "sc-47972",
       "title": "Winterfest Train and Village",
       "start": "2026-12-31T08:00:00Z",
@@ -519,7 +375,7 @@
     },
     {
       "id": "tm-vvG1HZ_oS_MdOb",
-      "title": "Beauty and The Beast",
+      "title": "Disney's Beauty and the Beast (Touring)",
       "start": "2026-12-31T21:00:00Z",
       "end": null,
       "allDay": false,
@@ -676,7 +532,7 @@
       "category": "Music",
       "url": "https://www.ticketweb.com/event/reboot-a-nye-countdown-club-chop-suey-tickets/15097183",
       "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": 31.16,
+      "priceFrom": 36.82,
       "source": "ticketmaster"
     },
     {
@@ -765,6 +621,24 @@
       },
       "category": "Volunteering",
       "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D215230335",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-gov"
+    },
+    {
+      "id": "sg-182114597",
+      "title": "Open Adoption Hours",
+      "start": "2027-01-01T21:00:00.000Z",
+      "end": "2027-01-02T01:00:00.000Z",
+      "allDay": false,
+      "venue": {
+        "name": "2061 15th Ave. W.",
+        "address": null,
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D182114597",
       "image": null,
       "priceFrom": null,
       "source": "seattle-gov"
@@ -878,6 +752,24 @@
       "source": "seattle-center"
     },
     {
+      "id": "sc-51778",
+      "title": "Chicka Chicka Boom Boom: The Holiday Show",
+      "start": "2027-01-02T18:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Seattle Children&#39;s Theatre",
+        "address": null,
+        "lat": 47.6204545,
+        "lng": -122.3523744
+      },
+      "category": "Festivals",
+      "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51778",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
+    },
+    {
       "id": "sg-206117004",
       "title": "We Love Tashkent and North Capitol Hill",
       "start": "2027-01-02T18:00:00.000Z",
@@ -896,6 +788,42 @@
       "source": "seattle-gov"
     },
     {
+      "id": "sc-a-klingon-christmas-carol",
+      "title": "A Klingon Christmas Carol",
+      "start": "2027-01-02T22:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Center Theatre at Seattle Center",
+        "address": null,
+        "lat": 47.6215106,
+        "lng": -122.3508846
+      },
+      "category": null,
+      "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
+    },
+    {
+      "id": "sc-51281",
+      "title": "Peter Pan Goes Wrong",
+      "start": "2027-01-02T22:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Seattle Repertory Theatre",
+        "address": null,
+        "lat": 47.6239152,
+        "lng": -122.3536861
+      },
+      "category": null,
+      "url": "https://www.seattlecenter.com/events/event-calendar/peter-pan-goes-wrong-x51281",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
+    },
+    {
       "id": "sg-211883496",
       "title": "Waterfront Park Firepit Socials (Bonfires)",
       "start": "2027-01-02T23:00:00.000Z",
@@ -912,6 +840,24 @@
       "image": null,
       "priceFrom": null,
       "source": "seattle-gov"
+    },
+    {
+      "id": "sc-51881",
+      "title": "Kraken Pregame in the Armory 26/27",
+      "start": "2027-01-03T01:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Armory",
+        "address": null,
+        "lat": 47.6215514,
+        "lng": -122.3509426
+      },
+      "category": "Sports",
+      "url": "https://www.seattlecenter.com/events/event-calendar/kraken-pregame-in-the-armory-26/27-x51881",
+      "image": null,
+      "priceFrom": 0,
+      "source": "seattle-center"
     },
     {
       "id": "tm-rZ7HnEZ1Af8Obf",
@@ -946,6 +892,60 @@
       "category": "Sports",
       "url": "https://www.ticketmaster.com/mens-basketball-vs-loyola-marymount-seattle-washington-01-02-2027/event/0F006556D54EFAB7",
       "image": "https://s1.ticketm.net/dam/e/baf/02667f0e-f718-4712-a506-7f90ed044baf_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "sc-seattle-kraken-vs-new-york-islanders",
+      "title": "Seattle Kraken vs New York Islanders",
+      "start": "2027-01-03T03:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Climate Pledge Arena",
+        "address": null,
+        "lat": 47.6221,
+        "lng": -122.353988
+      },
+      "category": "Sports",
+      "url": "https://www.seattlecenter.com/events/event-calendar/seattle-kraken-vs-new-york-islanders",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
+    },
+    {
+      "id": "tm-vvG1HZ_oS_NSjx",
+      "title": "Disney's Beauty and the Beast (Touring)",
+      "start": "2027-01-03T03:30:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Paramount Theatre",
+        "address": "911 Pine St",
+        "lat": 47.613566,
+        "lng": -122.33191
+      },
+      "category": "Arts & theatre",
+      "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-01-02-2027/event/0F00651CD98F3722",
+      "image": "https://s1.ticketm.net/dam/a/d79/77d6e32c-631c-4539-bd38-1b848f90cd79_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-Z7r9jZ1AAA4PK",
+      "title": "Kenny G",
+      "start": "2027-01-03T03:30:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Jazz Alley",
+        "address": "2033 6th Ave.",
+        "lat": 47.6157,
+        "lng": -122.344498
+      },
+      "category": "Music",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4PK",
+      "image": "https://s1.ticketm.net/dam/a/388/120de5c3-5da8-4708-aa63-3319aa178388_RETINA_LANDSCAPE_16_9.jpg",
       "priceFrom": null,
       "source": "ticketmaster"
     },
