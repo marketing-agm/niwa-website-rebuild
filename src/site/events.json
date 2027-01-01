@@ -1,6 +1,6 @@
 {
-  "checked": "2026-12-31T17:55:17.933Z",
-  "updated": "2026-12-31T17:55:17.933Z",
+  "checked": "2027-01-01T18:14:30.690Z",
+  "updated": "2027-01-01T18:14:30.690Z",
   "sources": [
     "Visit Seattle",
     "City of Seattle",
@@ -14,63 +14,9 @@
   },
   "events": [
     {
-      "id": "e12-120363",
-      "title": "Aquarium happy hour",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Waterfront",
-        "address": "Seattle Aquarium, 1483 Alaskan Way Pier 59, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://www.seattleaquarium.org/events/after-hours-new-years-fishes/",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-118746",
-      "title": "Ballroom dance party",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Capitol Hill",
-        "address": "Century Ballroom, 915 E Pine St, Seattle, WA 98122",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Arts & theatre",
-      "url": "https://www.strangertickets.com/events/189358922/new-years-eve-at-reverie-ballroom",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-119566",
-      "title": "Dinner dance",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Capitol Hill",
-        "address": "Polish Cultural Center, 1714 18th Ave, Seattle, WA 98122",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Arts & theatre",
-      "url": "https://polishhome.org/blog/aec_events/new-years-eve-a-moulin-rouge-night/",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
       "id": "e12-107166",
       "title": "Gingerbread Village",
-      "start": "2026-12-31T08:00:00Z",
+      "start": "2027-01-01T08:00:00Z",
       "end": null,
       "allDay": true,
       "venue": {
@@ -86,508 +32,22 @@
       "source": "events12"
     },
     {
-      "id": "e12-120483",
-      "title": "Glowing art",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "Coliseum, 500 Pike St, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Museums & galleries",
-      "url": "https://conruartfoundation.org/coliseum-of-art/let-there-be-light",
-      "image": null,
-      "priceFrom": 0,
-      "source": "events12"
-    },
-    {
-      "id": "e12-118740",
-      "title": "Improvised comedy",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "Unexpected Productions Improv, 1428 Post Alley, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Arts & theatre",
-      "url": "https://www.eventbrite.com/e/xtreme-theatresports-new-years-eve-party-tickets-1988251218918",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-100363",
-      "title": "Jazz party",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "Benaroya Hall, 200 University St, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Music",
-      "url": "https://benaroyahall.org/en/concerttickets/calendar/2026-2027/26nye",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-119545",
-      "title": "Latin party",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "SoDo",
-        "address": "Club Sur, 2901 1st Ave S, Seattle, WA 98134",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://seattleclubsur.com/e/a-o-nuevo-en-el-sur-a-new-year-s-gala-2006095975064/",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-104751",
-      "title": "Movie: Moulin Rouge",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Lower Queen Anne",
-        "address": "SIFF Cinema Uptown, 511 Queen Anne Ave N, Seattle, WA 98109",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Film",
-      "url": "https://www.siff.net/programs-and-events/holiday-favorites/moulin-rouge-new-years-eve-sing-along",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-100251",
-      "title": "New Year’s at Seattle Center",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Seattle Center",
-        "address": "Space Needle, 400 Broad St, Seattle, WA 98109",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://www.seattlecenter.com/events/featured-events/new-years-eve",
-      "image": null,
-      "priceFrom": 0,
-      "source": "events12"
-    },
-    {
-      "id": "e12-118696",
-      "title": "Party – W Seattle",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "W Seattle, 1112 4th Ave, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://vipnightlife.com/events/2027-posh-w-seattle-new-years-eve-party/",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-119546",
-      "title": "Penthouse party",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "First Hill",
-        "address": "Hotel Sorrento, 900 Madison St, Seattle, WA 98104",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://events.humanitix.com/sorrento-2026-nye-the-last-act",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-120504",
-      "title": "Salsa dance",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Seattle",
-        "address": "Pivot Dance Emporium, 3220 1st Ave S, Seattle, WA 98134",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Arts & theatre",
-      "url": "https://www.eventbrite.com/e/caliente-countdown-a-salsa-bachata-nye-event-tickets-2003746883869",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "sc-seattle-center-sculpture-walk-2026",
-      "title": "Seattle Center Sculpture Walk 2026",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Seattle Center",
-        "address": null,
-        "lat": 47.6219473,
-        "lng": -122.3517443
-      },
-      "category": "Museums & galleries",
-      "url": "https://www.seattlecenter.com/events/event-calendar/seattle-center-sculpture-walk-2026",
-      "image": null,
-      "priceFrom": 0,
-      "source": "seattle-center"
-    },
-    {
-      "id": "e12-119099",
-      "title": "Tango dance party",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Capitol Hill",
-        "address": "Dance Underground, 340 15th Ave E, Seattle, WA 98112",
-        "lat": null,
-        "lng": null
-      },
-      "category": "Arts & theatre",
-      "url": "https://www.seattletango.com/event/event.htm#nye",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "e12-119561",
-      "title": "Triple Door",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Downtown",
-        "address": "The Triple Door, 216 Union St, Seattle, WA 98101",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://tickets.thetripledoor.net/eventperformances.asp?evt=2296",
-      "image": null,
-      "priceFrom": null,
-      "source": "events12"
-    },
-    {
-      "id": "sc-47972",
-      "title": "Winterfest Train and Village",
-      "start": "2026-12-31T08:00:00Z",
-      "end": null,
-      "allDay": true,
-      "venue": {
-        "name": "Armory",
-        "address": null,
-        "lat": 47.6215514,
-        "lng": -122.3509426
-      },
-      "category": "Festivals",
-      "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village-x47972",
-      "image": null,
-      "priceFrom": 0,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sg-204684405",
-      "title": "Connect and Assist: Utility Bill Assistance",
-      "start": "2026-12-31T18:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Seattle Municipal Tower",
-        "address": "700 5th Ave, Seattle, WA 98104",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D204684405",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-gov"
-    },
-    {
-      "id": "sc-51777",
-      "title": "Chicka Chicka Boom Boom: The Holiday Show",
-      "start": "2026-12-31T19:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Seattle Children&#39;s Theatre",
-        "address": null,
-        "lat": 47.6204545,
-        "lng": -122.3523744
-      },
-      "category": "Festivals",
-      "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51777",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sg-207247744",
-      "title": "Daybreak Community & Land Tending",
-      "start": "2026-12-31T19:00:00.000Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Seattle",
-        "address": null,
-        "lat": null,
-        "lng": null
-      },
-      "category": "Volunteering",
-      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D207247744",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-gov"
-    },
-    {
-      "id": "tm-vvG1HZ_oS_MdOb",
-      "title": "Disney's Beauty and the Beast (Touring)",
-      "start": "2026-12-31T21:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Paramount Theatre",
-        "address": "911 Pine St",
-        "lat": 47.613566,
-        "lng": -122.33191
-      },
-      "category": "Arts & theatre",
-      "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-12-31-2026/event/0F00651CD9DC3818",
-      "image": "https://s1.ticketm.net/dam/a/d79/77d6e32c-631c-4539-bd38-1b848f90cd79_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "sg-179647322",
-      "title": "Open Adoption Hours",
-      "start": "2026-12-31T21:00:00.000Z",
-      "end": "2027-01-01T01:00:00.000Z",
-      "allDay": false,
-      "venue": {
-        "name": "2061 15th Ave. W.",
-        "address": "2061 15th Ave W, Seattle, WA 98119",
-        "lat": null,
-        "lng": null
-      },
-      "category": null,
-      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D179647322",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-gov"
-    },
-    {
-      "id": "sc-50430",
+      "id": "vs-442263158",
       "title": "Peter Pan Goes Wrong",
-      "start": "2026-12-31T22:00:00Z",
-      "end": null,
-      "allDay": false,
+      "start": "2027-01-01T08:00:00Z",
+      "end": "2027-01-03T08:00:00Z",
+      "allDay": true,
       "venue": {
-        "name": "Seattle Repertory Theatre",
+        "name": "Seattle Rep",
         "address": null,
-        "lat": 47.6239152,
-        "lng": -122.3536861
+        "lat": null,
+        "lng": null
       },
-      "category": null,
-      "url": "https://www.seattlecenter.com/events/event-calendar/peter-pan-goes-wrong-x50430",
+      "category": "Arts & theatre",
+      "url": "https://www.seattlerep.org/plays/202627-season/peter-pan-goes-wrong",
       "image": null,
       "priceFrom": null,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sc-seattle-torrent-vs-new-york-sirens",
-      "title": "Seattle Torrent vs New York Sirens",
-      "start": "2026-12-31T22:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Climate Pledge Arena",
-        "address": null,
-        "lat": 47.6221,
-        "lng": -122.353988
-      },
-      "category": "Sports",
-      "url": "https://www.seattlecenter.com/events/event-calendar/seattle-torrent-vs-new-york-sirens",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sc-a-klingon-christmas-carol-nye-countdown-",
-      "title": "A Klingon Christmas Carol: NYE Countdown with Klingons!",
-      "start": "2027-01-01T03:30:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Center Theatre at Seattle Center",
-        "address": null,
-        "lat": 47.6215106,
-        "lng": -122.3508846
-      },
-      "category": null,
-      "url": "https://www.seattlecenter.com/events/event-calendar/a-klingon-christmas-carol-nye-countdown-with-klingons",
-      "image": null,
-      "priceFrom": null,
-      "source": "seattle-center"
-    },
-    {
-      "id": "sc-winterfest-new-year-s-eve-celebration-co",
-      "title": "Winterfest New Year's Eve Celebration: CopaStetic Band",
-      "start": "2027-01-01T04:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Armory",
-        "address": null,
-        "lat": 47.6215514,
-        "lng": -122.3509426
-      },
-      "category": "Festivals",
-      "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-new-years-eve-celebration-copastetic-band",
-      "image": null,
-      "priceFrom": 0,
-      "source": "seattle-center"
-    },
-    {
-      "id": "tm-Z7r9jZ1AAAUus",
-      "title": "Bollywood New Year’s Eve",
-      "start": "2027-01-01T05:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "El Corazon",
-        "address": "109 Eastlake Avenue East",
-        "lat": 47.630699,
-        "lng": -122.3461
-      },
-      "category": "Music",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUus",
-      "image": "https://s1.ticketm.net/dam/a/e12/1d626f5e-2b5f-4cc1-9621-6d7f42f8ae12_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-vvG1HZ_4p0F1Er",
-      "title": "Insomniac Presents SLANDER SEATTLE NYE (18+)",
-      "start": "2027-01-01T05:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "WAMU Theater",
-        "address": "800 Occidental Ave S",
-        "lat": 47.596704,
-        "lng": -122.332085
-      },
-      "category": "Music",
-      "url": "https://www.ticketmaster.com/insomniac-presents-slander-seattle-nye-18-seattle-washington-12-31-2026/event/0F006555A420A9DE",
-      "image": "https://s1.ticketm.net/dam/a/3ed/a582b498-274e-40bc-9878-782d65f4f3ed_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-rZ7HnEZ1A4e9kd",
-      "title": "REBOOT: A NYE Countdown Club Night",
-      "start": "2027-01-01T05:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Chop Suey",
-        "address": "1325 E Madison St.",
-        "lat": 47.613485,
-        "lng": -122.314457
-      },
-      "category": "Music",
-      "url": "https://www.ticketweb.com/event/reboot-a-nye-countdown-club-chop-suey-tickets/15097183",
-      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": 36.82,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "tm-vvG1HZ_49y4xKE",
-      "title": "WAMU Theater Amplified: Slander (Not an Event Ticket)",
-      "start": "2027-01-01T05:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "WAMU Theater",
-        "address": "800 Occidental Ave S",
-        "lat": 47.596704,
-        "lng": -122.332085
-      },
-      "category": "Community",
-      "url": "https://www.ticketmaster.com/wamu-theater-amplified-slander-not-an-seattle-washington-12-31-2026/event/0F006555F95624E7",
-      "image": "https://s1.ticketm.net/dam/e/e19/d4ed49cd-20b6-4014-bcf2-00fdcf363e19_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
-    },
-    {
-      "id": "sc-winterfest-new-year-s-eve-celebration-fo",
-      "title": "Winterfest New Year's Eve Celebration: Fountain of Light",
-      "start": "2027-01-01T05:00:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "International Fountain",
-        "address": null,
-        "lat": 47.6219473,
-        "lng": -122.3517443
-      },
-      "category": "Festivals",
-      "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-new-years-eve-celebration-fountain-of-light",
-      "image": null,
-      "priceFrom": 0,
-      "source": "seattle-center"
-    },
-    {
-      "id": "tm-vvG1HZ_5wTJWxo",
-      "title": "Seattle Seahawks Season Ticket Notification List",
-      "start": "2027-01-01T07:59:00Z",
-      "end": null,
-      "allDay": false,
-      "venue": {
-        "name": "Lumen Field",
-        "address": "800 Occidental Ave S",
-        "lat": 47.595083,
-        "lng": -122.331607
-      },
-      "category": "Sports",
-      "url": "https://am.ticketmaster.com/seahawks/buy/NotificationList?_gl=1%2Av2umhk%2A_gcl_au%2AMTg5NTkxODkxNC4xNzczMzMzNDg4%2A_ga%2AMTQ0MzIzODQ0LjE3NjUzMTYyNDU.%2A_ga_Z75VDJF1JJ%2AczE3Nzk5MjI1MjQkbzY3JGcxJHQxNzc5OTIyNTI2JGo1OCRsMCRoMA",
-      "image": "https://s1.ticketm.net/dam/a/2db/0bae3d29-946e-44fd-aebd-2618ce30b2db_RETINA_LANDSCAPE_16_9.jpg",
-      "priceFrom": null,
-      "source": "ticketmaster"
+      "source": "visit-seattle"
     },
     {
       "id": "sc-51279",
@@ -716,6 +176,24 @@
       "source": "ticketmaster"
     },
     {
+      "id": "e12-118516",
+      "title": "Hockey",
+      "start": "2027-01-02T08:00:00Z",
+      "end": "2027-04-03T07:00:00Z",
+      "allDay": true,
+      "venue": {
+        "name": "Seattle Center",
+        "address": "Climate Pledge Arena, 334 1st Ave N, Seattle, WA 98109",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://www.nhl.com/kraken/schedule/2027-01-01",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
       "id": "tm-vvG1HZ_2SpGWJh",
       "title": "Pre-Game Tours - Climate Pledge Arena Tours",
       "start": "2027-01-02T08:00:00Z",
@@ -783,6 +261,24 @@
       },
       "category": null,
       "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D206117004",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-gov"
+    },
+    {
+      "id": "sg-179649564",
+      "title": "Open Adoption Hours",
+      "start": "2027-01-02T21:00:00.000Z",
+      "end": "2027-01-03T01:00:00.000Z",
+      "allDay": false,
+      "venue": {
+        "name": "2061 15th Ave. W.",
+        "address": "2061 15th Ave W, Seattle, WA 98119",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D179649564",
       "image": null,
       "priceFrom": null,
       "source": "seattle-gov"
@@ -915,7 +411,7 @@
     },
     {
       "id": "tm-vvG1HZ_oS_NSjx",
-      "title": "Disney's Beauty and the Beast (Touring)",
+      "title": "Beauty and The Beast",
       "start": "2027-01-03T03:30:00Z",
       "end": null,
       "allDay": false,
@@ -950,6 +446,114 @@
       "source": "ticketmaster"
     },
     {
+      "id": "tm-rZ7HnEZ1Af8M80",
+      "title": "DANCE THE DECADES",
+      "start": "2027-01-03T05:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Chop Suey",
+        "address": "1325 E Madison St.",
+        "lat": 47.613485,
+        "lng": -122.314457
+      },
+      "category": "Music",
+      "url": "https://www.ticketweb.com/event/dance-the-decades-chop-suey-tickets/14437424",
+      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "e12-118737",
+      "title": "Jazz",
+      "start": "2027-01-03T08:00:00Z",
+      "end": null,
+      "allDay": true,
+      "venue": {
+        "name": "First Hill",
+        "address": "Seattle First Baptist, 1111 Harvard Ave, Seattle, WA 98122",
+        "lat": null,
+        "lng": null
+      },
+      "category": "Music",
+      "url": "https://www.facebook.com/events/1080846637692130",
+      "image": null,
+      "priceFrom": 0,
+      "source": "events12"
+    },
+    {
+      "id": "tm-vvG1HZ_2SpCcJJ",
+      "title": "Pre-Game Tours - Climate Pledge Arena Tours",
+      "start": "2027-01-03T08:00:00Z",
+      "end": null,
+      "allDay": true,
+      "venue": {
+        "name": "Climate Pledge Arena",
+        "address": "334 1st Ave N",
+        "lat": 47.622126,
+        "lng": -122.354016
+      },
+      "category": "Community",
+      "url": "https://www.ticketmaster.com/pregame-tours-climate-pledge-arena-tours-seattle-washington-01-03-2027/event/0F0064FCD63AD9A6",
+      "image": "https://s1.ticketm.net/dam/e/ff3/54258e90-bd52-45e3-8e37-abf917554ff3_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "sc-51780",
+      "title": "Chicka Chicka Boom Boom: The Holiday Show",
+      "start": "2027-01-03T19:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Seattle Children&#39;s Theatre",
+        "address": null,
+        "lat": 47.6204545,
+        "lng": -122.3523744
+      },
+      "category": "Festivals",
+      "url": "https://www.seattlecenter.com/events/event-calendar/chicka-chicka-boom-boom-the-holiday-show-x51780",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
+    },
+    {
+      "id": "tm-vvG1HZ_oS_PdjU",
+      "title": "Disney's Beauty and the Beast (Touring)",
+      "start": "2027-01-03T21:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Paramount Theatre",
+        "address": "911 Pine St",
+        "lat": 47.613566,
+        "lng": -122.33191
+      },
+      "category": "Arts & theatre",
+      "url": "https://www.ticketmaster.com/disneys-beauty-and-the-beast-touring-seattle-washington-01-03-2027/event/0F00651CD9943736",
+      "image": "https://s1.ticketm.net/dam/a/d79/77d6e32c-631c-4539-bd38-1b848f90cd79_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "sc-51285",
+      "title": "Kraken Pregame in the Armory 26/27",
+      "start": "2027-01-03T23:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Armory",
+        "address": null,
+        "lat": 47.6215514,
+        "lng": -122.3509426
+      },
+      "category": "Sports",
+      "url": "https://www.seattlecenter.com/events/event-calendar/kraken-pregame-in-the-armory-26/27-x51285",
+      "image": null,
+      "priceFrom": 0,
+      "source": "seattle-center"
+    },
+    {
       "id": "sg-211883497",
       "title": "Waterfront Park Firepit Socials (Bonfires)",
       "start": "2027-01-03T23:00:00.000Z",
@@ -966,6 +570,96 @@
       "image": null,
       "priceFrom": null,
       "source": "seattle-gov"
+    },
+    {
+      "id": "sc-51286",
+      "title": "Seattle Kraken vs Vancouver Canucks",
+      "start": "2027-01-04T01:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Climate Pledge Arena",
+        "address": null,
+        "lat": 47.6221,
+        "lng": -122.353988
+      },
+      "category": "Sports",
+      "url": "https://www.seattlecenter.com/events/event-calendar/seattle-kraken-vs-vancouver-canucks-x51286",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
+    },
+    {
+      "id": "tm-Z7r9jZ1AAA4P4",
+      "title": "Kenny G",
+      "start": "2027-01-04T03:30:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Jazz Alley",
+        "address": "2033 6th Ave.",
+        "lat": 47.6157,
+        "lng": -122.344498
+      },
+      "category": "Music",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4P4",
+      "image": "https://s1.ticketm.net/dam/a/388/120de5c3-5da8-4708-aa63-3319aa178388_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-rZ7HnEZ1A47w8K",
+      "title": "Flammable",
+      "start": "2027-01-04T06:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Chop Suey",
+        "address": "1325 E Madison St.",
+        "lat": 47.613485,
+        "lng": -122.314457
+      },
+      "category": "Music",
+      "url": "https://www.ticketweb.com/event/flammable-chop-suey-tickets/15132413",
+      "image": "https://s1.ticketm.net/dam/c/df8/81eadad8-4449-412e-a2b1-3d8bbb78edf8_106181_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-vvG1HZ_4rzhD1Z",
+      "title": "Seattle Mariners Ballpark Tour",
+      "start": "2027-01-04T08:00:00Z",
+      "end": null,
+      "allDay": true,
+      "venue": {
+        "name": "T-Mobile Park",
+        "address": "1250 1st Ave S.",
+        "lat": 47.590333,
+        "lng": -122.33285
+      },
+      "category": "Community",
+      "url": "https://www.ticketmaster.com/seattle-mariners-ballpark-tour-seattle-washington-01-04-2027/event/0F006557B86FB280",
+      "image": "https://s1.ticketm.net/dam/a/1a6/5487c2cb-fc09-4cf4-8f7f-f29e74fa71a6_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "e12-118726",
+      "title": "Short films",
+      "start": "2027-01-04T08:00:00Z",
+      "end": "2027-01-19T08:00:00Z",
+      "allDay": true,
+      "venue": {
+        "name": "Capitol Hill",
+        "address": "Northwest Film Forum, 1515 12th Ave, Seattle, WA 98122",
+        "lat": null,
+        "lng": null
+      },
+      "category": "Film",
+      "url": "https://nwfilmforum.org/films/2026-sundance-film-festival-short-film-tour/",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
     },
     {
       "id": "sg-214112494",
@@ -1002,6 +696,60 @@
       "image": null,
       "priceFrom": null,
       "source": "seattle-gov"
+    },
+    {
+      "id": "sc-51290",
+      "title": "Seattle Kraken vs. Tampa Bay Lightning",
+      "start": "2027-01-06T02:40:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Climate Pledge Arena",
+        "address": null,
+        "lat": 47.6221,
+        "lng": -122.353988
+      },
+      "category": "Sports",
+      "url": "https://www.seattlecenter.com/events/event-calendar/seattle-kraken-vs-tampa-bay-lightning-x51290",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
+    },
+    {
+      "id": "tm-vvG1HZ_44GOz5b",
+      "title": "Brandi Carlile: Burn The Setlist (The All Request Tour)",
+      "start": "2027-01-06T04:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Paramount Theatre",
+        "address": "911 Pine St",
+        "lat": 47.613566,
+        "lng": -122.33191
+      },
+      "category": "Music",
+      "url": "https://www.ticketmaster.com/brandi-carlile-burn-the-setlist-the-seattle-washington-01-05-2027/event/0F0065554C8382D8",
+      "image": "https://s1.ticketm.net/dam/e/728/0763e11e-e458-4601-9219-ad0a2ed8a728_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-vvG1HZ_4rzq511",
+      "title": "Seattle Mariners Ballpark Tour",
+      "start": "2027-01-06T08:00:00Z",
+      "end": null,
+      "allDay": true,
+      "venue": {
+        "name": "T-Mobile Park",
+        "address": "1250 1st Ave S.",
+        "lat": 47.590333,
+        "lng": -122.33285
+      },
+      "category": "Community",
+      "url": "https://www.ticketmaster.com/seattle-mariners-ballpark-tour-seattle-washington-01-06-2027/event/0F006557B874B28A",
+      "image": "https://s1.ticketm.net/dam/a/1a6/5487c2cb-fc09-4cf4-8f7f-f29e74fa71a6_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
     },
     {
       "id": "sg-214115046",
@@ -1058,6 +806,78 @@
       "source": "seattle-gov"
     },
     {
+      "id": "tm-vvG1HZ_4h4fLnB",
+      "title": "Men's Basketball vs Pepperdine",
+      "start": "2027-01-07T03:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Seattle University Redhawk Center",
+        "address": "550 14th Ave",
+        "lat": 47.606668,
+        "lng": -122.314139
+      },
+      "category": "Sports",
+      "url": "https://www.ticketmaster.com/mens-basketball-vs-pepperdine-seattle-washington-01-06-2027/event/0F006556D551FABA",
+      "image": "https://s1.ticketm.net/dam/e/f1f/2933928b-2006-48a0-8b2b-caacd9127f1f_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-vvG1HZ_44GxF5-",
+      "title": "Brandi Carlile: Burn The Setlist (The All Request Tour)",
+      "start": "2027-01-07T04:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Paramount Theatre",
+        "address": "911 Pine St",
+        "lat": 47.613566,
+        "lng": -122.33191
+      },
+      "category": "Music",
+      "url": "https://www.ticketmaster.com/brandi-carlile-burn-the-setlist-the-seattle-washington-01-06-2027/event/0F0065554C8882E1",
+      "image": "https://s1.ticketm.net/dam/e/43c/87980be0-f727-4335-a4bd-65768f9eb43c_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "tm-rZ7HnEZ1A4eAvK",
+      "title": "Muñeca, Miscomings, Toxic Tears",
+      "start": "2027-01-07T04:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Chop Suey",
+        "address": "1325 E Madison St.",
+        "lat": 47.613485,
+        "lng": -122.314457
+      },
+      "category": "Music",
+      "url": "https://www.ticketweb.com/event/mueca-miscomings-toxic-tears-chop-suey-tickets/15085053",
+      "image": "https://s1.ticketm.net/dam/c/797/5e693c26-2881-4776-8f0c-3aa94bfa3797_106511_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": 15.47,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "e12-118538",
+      "title": "Furry convention",
+      "start": "2027-01-07T08:00:00Z",
+      "end": "2027-01-10T08:00:00Z",
+      "allDay": true,
+      "venue": {
+        "name": "Downtown",
+        "address": "Hyatt Regency Seattle, 808 Howell St, Seattle, WA 98101",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://www.anthronw.com/anw9/",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
       "id": "sg-214115164",
       "title": "Transportation, Waterfront, & Seattle Center Committee",
       "start": "2027-01-07T17:30:00.000Z",
@@ -1071,6 +891,24 @@
       },
       "category": "Public meetings",
       "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D214115164",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-gov"
+    },
+    {
+      "id": "sg-215230336",
+      "title": "Daybreak Community & Land Tending",
+      "start": "2027-01-07T19:00:00.000Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Seattle",
+        "address": null,
+        "lat": null,
+        "lng": null
+      },
+      "category": "Volunteering",
+      "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D215230336",
       "image": null,
       "priceFrom": null,
       "source": "seattle-gov"
@@ -1092,6 +930,168 @@
       "image": null,
       "priceFrom": null,
       "source": "seattle-gov"
+    },
+    {
+      "id": "tm-vvG1HZ_4lKCBml",
+      "title": "Women's Basketball vs Denver",
+      "start": "2027-01-08T02:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Seattle University Redhawk Center",
+        "address": "550 14th Ave",
+        "lat": 47.606668,
+        "lng": -122.314139
+      },
+      "category": "Sports",
+      "url": "https://www.ticketmaster.com/womens-basketball-vs-denver-seattle-washington-01-07-2027/event/0F00655AD33BABAB",
+      "image": "https://s1.ticketm.net/dam/e/818/41e68e30-c71d-429f-b35d-93ddcca20818_RETINA_LANDSCAPE_16_9.jpg",
+      "priceFrom": null,
+      "source": "ticketmaster"
+    },
+    {
+      "id": "sc-51294",
+      "title": "Seattle Torrent vs Ottawa Charge",
+      "start": "2027-01-09T03:00:00Z",
+      "end": null,
+      "allDay": false,
+      "venue": {
+        "name": "Climate Pledge Arena",
+        "address": null,
+        "lat": 47.6221,
+        "lng": -122.353988
+      },
+      "category": "Sports",
+      "url": "https://www.seattlecenter.com/events/event-calendar/seattle-torrent-vs-ottawa-charge-x51294",
+      "image": null,
+      "priceFrom": null,
+      "source": "seattle-center"
+    },
+    {
+      "id": "e12-119554",
+      "title": "French Epiphany tasting",
+      "start": "2027-01-09T08:00:00Z",
+      "end": null,
+      "allDay": true,
+      "venue": {
+        "name": "Belltown",
+        "address": "Centennial Tower, 2515 4th Ave, Seattle, WA 98121",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://www.afseattle.org/event-rsvp/la-galette-des-rois-2027/",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
+      "id": "e12-119075",
+      "title": "Gourmet cooking class",
+      "start": "2027-01-09T08:00:00Z",
+      "end": "2027-03-27T07:00:00Z",
+      "allDay": true,
+      "venue": {
+        "name": "Belltown",
+        "address": "Hotel Andra, 2000 4th Ave, Seattle, WA 98121",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://www.hotstovesociety.com/store/events/",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
+      "id": "e12-120507",
+      "title": "Silent reading event",
+      "start": "2027-01-10T08:00:00Z",
+      "end": null,
+      "allDay": true,
+      "venue": {
+        "name": "Seattle",
+        "address": "Browne Family Vineyards, 413 1st Ave S, Seattle, WA 98104",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://www.readandretreatsociety.com/",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
+      "id": "e12-118772",
+      "title": "World explorer show",
+      "start": "2027-01-10T08:00:00Z",
+      "end": "2027-01-12T08:00:00Z",
+      "allDay": true,
+      "venue": {
+        "name": "Downtown",
+        "address": "Benaroya Hall, 200 University St, Seattle, WA 98101",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://benaroyahall.org/en/benaroyahall/bh-calendar/2026-2027/26natgeo2",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
+      "id": "e12-118774",
+      "title": "Outdoor adventure films",
+      "start": "2027-01-13T08:00:00Z",
+      "end": "2027-01-14T08:00:00Z",
+      "allDay": true,
+      "venue": {
+        "name": "Downtown",
+        "address": "Benaroya Hall, 200 University St, Seattle, WA 98101",
+        "lat": null,
+        "lng": null
+      },
+      "category": "Film",
+      "url": "https://www.mountaineers.org/events/banff",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
+      "id": "e12-113518",
+      "title": "Acrobatic show",
+      "start": "2027-01-15T08:00:00Z",
+      "end": "2027-01-31T08:00:00Z",
+      "allDay": true,
+      "venue": {
+        "name": "Capitol Hill",
+        "address": "12th Avenue Arts, 1620 12th Ave, Seattle, WA 98122",
+        "lat": null,
+        "lng": null
+      },
+      "category": null,
+      "url": "https://www.acrobaticconundrum.com/current-shows",
+      "image": null,
+      "priceFrom": null,
+      "source": "events12"
+    },
+    {
+      "id": "e12-118570",
+      "title": "MLK celebration",
+      "start": "2027-01-18T08:00:00Z",
+      "end": null,
+      "allDay": true,
+      "venue": {
+        "name": "Beacon Hill",
+        "address": "Northwest African American Museum, 2300 S Massachusetts St, Seattle, WA 98144",
+        "lat": null,
+        "lng": null
+      },
+      "category": "Festivals",
+      "url": "https://www.naamnw.org/king-day",
+      "image": null,
+      "priceFrom": 0,
+      "source": "events12"
     }
   ]
 }
